@@ -1,0 +1,12 @@
+{
+  "home_address": "",
+  "sncf_api_key": "",
+  "gtfs_feeds": [
+    {
+      "name": "SNCF",
+      "url": "https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip",
+      "type": "train"
+    }
+  ],
+  "favorite_routes": []
+}

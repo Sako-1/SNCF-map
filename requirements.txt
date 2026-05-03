@@ -1,0 +1,11 @@
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.28.0
+sentencepiece>=0.2.0
+customtkinter>=5.2.0
+tkintermapview>=1.29
+requests>=2.31.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pytest>=8.0.0
+pytest-mock>=3.12.0

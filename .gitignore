@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+data/gtfs/
+data/history/
+*.egg-info/
+dist/
+build/
+*.spec
+data/map_cache.db
